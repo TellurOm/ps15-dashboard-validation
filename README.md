@@ -3,7 +3,7 @@
 A **Software Testing Mini-Project** built with **Selenium WebDriver 4**, **TestNG 7**, and **Maven**.  
 Tests the [OrangeHRM Demo](https://opensource-demo.orangehrmlive.com) HR application using the **Page Object Model (POM)** design pattern.
 
-**Author:** Aryan Singh  
+**Author:** TellurOm
 **Framework:** Selenium 4 + TestNG 7 + ExtentReports 5  
 **Pattern:** Page Object Model (POM)
 
